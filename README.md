@@ -26,4 +26,4 @@ Doctoral research in audio signal processing, separating overlapping sources fro
 
 ### Elsewhere
 
-[LinkedIn](https://linkedin.com/in/gsiam) ·  [Ministry of Testing](https://www.ministryoftesting.com/p/giorgos.s)
+[LinkedIn](https://linkedin.com/in/gsiam) ·  [Ministry of Testing](https://www.ministryoftesting.com/p/giorgos.s) · [Substack](https://gsiam.substack.com/)
