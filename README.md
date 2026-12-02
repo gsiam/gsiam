@@ -1,6 +1,6 @@
 ## Hi, I'm Giorgos 👋
 
-I'm a Senior Quality Engineer based in Hamburg, Germany. 10+ years across QA,
+I'm a Senior Quality Engineer based in Hamburg, Germany. 11+ years across QA,
 test automation, and software engineering. Currently working on
 LLM and AI systems evaluation.
 
